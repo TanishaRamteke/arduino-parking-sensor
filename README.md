@@ -8,7 +8,7 @@ A parking sensor built with an Arduino Uno, an ultrasonic distance sensor and a 
 - Closer than 30 cm: fast beeps
 
 ## Circuit
-![ultrasonic parking sensor.png]
+![Circuit](ultrasonic parking sensor.png)
 
 - Ultrasonic sensor (3 pin): SIG to pin 7, 5V, GND
 - Buzzer: pin 8 and GND
